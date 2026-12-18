@@ -402,6 +402,7 @@ Compilers for Gleam and compilers written in Gleam.
 
 - [gleam-lang/gleam](https://github.com/gleam-lang/gleam) - The Gleam compiler.
 - [gleam-lang/example-lisp-interpreter](https://github.com/gleam-lang/example-lisp-interpreter/) - A toy Lisp interpreter in Gleam.
+- [CheckPickerUpper/gleam-luau](https://github.com/CheckPickerUpper/gleam-luau) - Compiles Gleam to Luau for Roblox, with typed Roblox bindings and TypeScript declarations for roblox-ts.
 
 ### Web applications
 
